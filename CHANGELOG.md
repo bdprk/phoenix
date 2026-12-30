@@ -1,5 +1,22 @@
 # Changelog
 
+## [23.6.0](https://github.com/Arize-ai/phoenix/compare/arize-phoenix-v23.5.0...arize-phoenix-v23.6.0) (2026-12-30)
+
+
+### Features
+
+* **settings:** show the instance's configuration at a glance on General ([#19276](https://github.com/Arize-ai/phoenix/issues/19276)) ([aa35818](https://github.com/Arize-ai/phoenix/commit/aa358188547e423dc060ecf3840da25d7b15fe13))
+
+
+### Bug Fixes
+
+* **deps:** update arize-phoenix-evals to 5.2.0 ([#19272](https://github.com/Arize-ai/phoenix/issues/19272)) ([0b45f88](https://github.com/Arize-ai/phoenix/commit/0b45f889e90a98069c006dac70debb2c624f4913))
+
+
+### Documentation
+
+* correct uv version guidance to 0.13.x ([#19252](https://github.com/Arize-ai/phoenix/issues/19252)) ([19f6eea](https://github.com/Arize-ai/phoenix/commit/19f6eeaee2374eebe4234c470a8407fbb28ccb5a))
+
 ## [23.5.0](https://github.com/Arize-ai/phoenix/compare/arize-phoenix-v23.4.0...arize-phoenix-v23.5.0) (2026-12-29)
 
 
